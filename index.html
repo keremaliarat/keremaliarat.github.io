@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kerem Ali Arat · Uygulamalar</title>
-<meta name="description" content="Bireysel geliştirici Kerem Ali Arat ve KAASHIF uygulaması. Independent developer Kerem Ali Arat and the KAASHIF app.">
+<meta name="description" content="Bireysel geliştirici Kerem Ali Arat: KAASHIF ve NöroSkor uygulamaları. Independent developer Kerem Ali Arat: the KAASHIF and NöroSkor apps.">
 <link rel="icon" href="/kaashif-logo.png">
 <style>
   :root { color-scheme: dark; --bg: #09090b; --card: #131316; --text: #e8e8ec; --muted: #a1a1aa; --accent: #ff793b; --line: #2a2a30; }
@@ -16,6 +16,7 @@
   header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
   header nav { display: flex; flex-wrap: wrap; gap: 4px 16px; } .brand { font-weight: 700; color: var(--text); text-decoration: none; letter-spacing: .04em; }
   .app { display: flex; gap: 16px; align-items: flex-start; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; margin: 16px 0; }
+  .badge { width: 72px; height: 72px; border-radius: 16px; flex: none; background: #1E3A5F; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 24px; }
   .app img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
   .app h3 { margin: 0 0 4px; font-size: 20px; } .links { display: flex; flex-wrap: wrap; gap: 4px 16px; }
   footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
@@ -24,10 +25,10 @@
 </head>
 <body>
 <main>
-<header><a class="brand" href="/">KEREM ALİ ARAT</a><nav><a href="/#kaashif">KAASHIF</a><a href="/support.html">Destek / Support</a><a href="/privacy.html">Gizlilik / Privacy</a></nav></header>
+<header><a class="brand" href="/">KEREM ALİ ARAT</a><nav><a href="/#kaashif">KAASHIF</a><a href="/noroskor/">NöroSkor</a><a href="/support.html">Destek / Support</a><a href="/privacy.html">Gizlilik / Privacy</a></nav></header>
 <h1>Kerem Ali Arat</h1>
 <p class="muted">Bireysel uygulama geliştiricisi · Türkiye · <a href="#en">English below</a></p>
-<p>Açık havada hareket edenler için mobil uygulamalar geliştiriyorum.</p>
+<p>Açık havada hareket edenler ve sağlık profesyonelleri için mobil uygulamalar geliştiriyorum.</p>
 
 <h2 id="kaashif">Uygulamalar</h2>
 <div class="app">
@@ -40,6 +41,16 @@
   </div>
 </div>
 
+<div class="app" id="noroskor">
+  <div class="badge" aria-hidden="true">NS</div>
+  <div>
+    <h3>NöroSkor</h3>
+    <p>Nörolojide sık kullanılan 34 skorlama ölçeğini (NIHSS, mRS, GKS, ASPECTS ve daha fazlası) tek uygulamada toplar. Skorları otomatik hesaplar, yorumu ve kaynakları gösterir. Çevrimdışı çalışır, hiçbir veri toplamaz.</p>
+    <p class="muted">iOS ve Android · Ücretsiz · Sağlık profesyonelleri için</p>
+    <p class="links"><a href="/noroskor/">Uygulama sayfası</a><a href="/noroskor/privacy.html">Gizlilik Politikası</a><a href="/noroskor/support.html">Destek</a></p>
+  </div>
+</div>
+
 <h2>İletişim</h2>
 <p>Soru, hata bildirimi ve veri talepleri için: <a href="mailto:keremaliarat@gmail.com">keremaliarat@gmail.com</a></p>
 
@@ -47,7 +58,7 @@
 
 <h1 id="en">Kerem Ali Arat</h1>
 <p class="muted">Independent app developer · Türkiye</p>
-<p>I build mobile apps for people who move outdoors.</p>
+<p>I build mobile apps for people who move outdoors and for healthcare professionals.</p>
 
 <h2>Apps</h2>
 <div class="app">
@@ -57,6 +68,16 @@
     <p>Shows your walks, runs and rides on a map. It clears the "Fog of War" over the places you have explored, replays your routes on 3D terrain with live telemetry and turns them into shareable videos. Record activities in the app, import GPX / FIT / TCX files, or read them from Health Connect / Apple Health.</p>
     <p class="muted">Android and iOS · Free · Coming soon to Google Play and the App Store</p>
     <p class="links"><a href="/privacy.html#en">Privacy Policy</a><a href="/terms.html#en">Terms of Use</a><a href="/support.html#en">Support</a></p>
+  </div>
+</div>
+
+<div class="app">
+  <div class="badge" aria-hidden="true">NS</div>
+  <div>
+    <h3>NöroSkor</h3>
+    <p>Brings 34 common neurological scoring scales (NIHSS, mRS, GCS, ASPECTS and more) into one app. Calculates scores automatically and shows the interpretation and references. Works offline and collects no data.</p>
+    <p class="muted">iOS and Android · Free · For healthcare professionals</p>
+    <p class="links"><a href="/noroskor/#en">App page</a><a href="/noroskor/privacy.html#en">Privacy Policy</a><a href="/noroskor/support.html#en">Support</a></p>
   </div>
 </div>
 
